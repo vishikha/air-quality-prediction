@@ -76,7 +76,7 @@ The dataset includes various air pollutants and environmental factors such as:
 
 ├── Air_Quality_Prediction.ipynb  
 ├── README.md  
-└── requirements.txt  
+
 
 ## 💡 Future Improvements
 
