@@ -61,7 +61,7 @@ The dataset includes various air pollutants and environmental factors such as:
 ## 🚀 How to Run
 
 1. Clone the repository:
-   git clone https://github.com/your-username/air-quality-prediction.git
+   git clone https://github.com/vishikha/air-quality-prediction
 
 2. Navigate to the project folder:
    cd air-quality-prediction
